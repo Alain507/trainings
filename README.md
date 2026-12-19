@@ -26,3 +26,15 @@ The above material was presented in the following presentations:
 ## Prompts for Report Generation using SOCRadar's MCP Server
 Please go to the new/dedicated section
 + https://github.com/intelligentcyber/ai/wiki/LLM-AI-Prompts-Database
+
+---
+
+## Copia local de las wikis (fork de Alain507)
+
+Las wikis de GitHub no se copian al hacer fork, así que su contenido se guardó en esta carpeta (copia del 19 dic 2026):
+
+- [wiki/trainings/All-links-related-to-SOCRadar-Trainings-and-Webinars.md](wiki/trainings/All-links-related-to-SOCRadar-Trainings-and-Webinars.md): todos los enlaces de los cursos y webinars de SOCRadar
+- [wiki/ai/LLM-AI-Prompts-Database.md](wiki/ai/LLM-AI-Prompts-Database.md): base de datos de prompts de IA
+- [wiki/ai/AI-powered-Pentesting-Tools-&-Autonomous-Pentesting.md](wiki/ai/AI-powered-Pentesting-Tools-&-Autonomous-Pentesting.md)
+
+Fuente original: [intelligentcyber/trainings](https://github.com/intelligentcyber/trainings) y [intelligentcyber/ai](https://github.com/intelligentcyber/ai) (GPL-3.0).
